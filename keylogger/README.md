@@ -17,8 +17,12 @@ cd /home/kydrak/Documents/Github/cybersecurity/malwareproject <!-- Há de mudar 
     c. <!-- Ativando o ambiente virtual --> python3 -m venv venv
 source venv/bin/activate
     
-    d. <!-- Ativando o venv antes de rodar o script(toda vez que reiniciar o vscode precisará fazer isso) 
+    d.<!--Ativando o venv antes de rodar o script(toda vez que reiniciar o vscode precisará fazer isso)  -->
     cd /home/kydrak/Documents/Github/cybersecurity/keylogger 
     source venv/bin/activate
     python3 keylogger.py
+
+# Entrando em configuração remota
+<!-- Instalando a biblioteca SMTPLIB -->
+pip install secure-smtplib
 
